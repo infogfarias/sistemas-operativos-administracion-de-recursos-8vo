@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<link rel="stylesheet" type="text/css" href="nav.css" />
+<meta http-equiv="content-type" content="text/html;  charset=utf-8" />
+<title>Actividad 3 | Recurso de Sistemas Operativos </title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<meta name="author" content="Prof. Gustavo Farías" />
+<link rel="license" type="text/html" href="http://creativecommons.org/licenses/by-sa/4.0/" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<!--[if lt IE 9]><script type="text/javascript" src="exe_html5.js"></script><![endif]-->
+<script type="text/javascript" src="exe_jquery.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+    </head>
+<body class="exe-web-site" id="exe-node-8"><script type="text/javascript">document.body.className+=" js"</script>
+<div id="content">
+<p id="skipNav"><a href="#main" class="sr-av">Saltar la navegación</a></p>
+<header id="header" ><div id="headerContent">Recurso de Sistemas Operativos</div></header>
+<nav id="siteNav">
+<ul>
+   <li><a href="index.html" class="daddy main-node">Inicio</a></li>
+   <li class="current-page-parent"><a href="descripcin_del_recurso.html" class="current-page-parent daddy">Descripción del recurso</a>
+   <ul>
+      <li><a href="gua_docente.html" class="no-ch">Guía Docente</a></li>
+      <li><a href="actividad_1.html" class="no-ch">Actividad 1</a></li>
+      <li><a href="actividad_2.html" class="no-ch">Actividad 2</a></li>
+      <li id="active"><a href="actividad_3.html" class="active no-ch">Actividad 3</a></li>
+      <li><a href="bibliografa.html" class="no-ch">Bibliografía</a></li>
+   </ul>
+   </li>
+</ul>
+</nav>
+<div id='topPagination'>
+<nav class="pagination noprt">
+<a href="actividad_2.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="bibliografa.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+<div id="main-wrapper">
+<section id="main">
+<header id="nodeDecoration"><h1 id="nodeTitle">Actividad 3</h1></header>
+<article class="iDevice_wrapper textIdevice em_iDevice" id="id19">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header iDevice_header_noIcon"><h1 class="iDeviceTitle">El sistema operativo en acción: multitarea y gestión de recursos</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta19_136_2" class="block iDevice_content">
+<div class="exe-text"><p>Duración total: 90 minutos | Modalidad: Colaborativa y práctica individual</p>
+<p><br />Recursos necesarios<br />Computadoras con Windows y Linux<br />Acceso a Internet para abrir varias pestañas<br />Navegador web actualizado (Chrome, Firefox, Edge, etc.)<br />Administrador de Tareas (Windows) / Monitor del Sistema (Linux)<br />Plantilla de tabla comparativa para registrar observaciones</p>
+<p></p>
+<p></p>
+<h2>Planilla de Observación - Actividad 3</h2>
+<p><strong>Consigna:</strong> Abre varias pestañas en el navegador web (mínimo 5, máximo 10) y registra el consumo de recursos en Windows y Linux, observando especialmente CPU y memoria. Reflexiona sobre las diferencias encontradas.</p>
+<table border="1" cellspacing="0" cellpadding="8">
+<tbody>
+<tr>
+<th>Navegador</th>
+<th>Número de pestañas abiertas</th>
+<th>Consumo CPU (%) - Windows</th>
+<th>Consumo Memoria (MB) - Windows</th>
+<th>Consumo CPU (%) - Linux</th>
+<th>Consumo Memoria (MB) - Linux</th>
+<th>Observaciones</th>
+</tr>
+<tr>
+<td>Ejemplo: Chrome</td>
+<td>5</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Ejemplo: Firefox</td>
+<td>10</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><br /><button onclick="descargarPDF()">Descargar en PDF</button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.25/jspdf.plugin.autotable.min.js"></script>
+<script>
+    function descargarPDF() {
+      const { jsPDF } = window.jspdf;
+      const doc = new jsPDF();
+
+      doc.setFontSize(14);
+      doc.text("Planilla de Observación - Actividad 3", 20, 20);
+      doc.setFontSize(11);
+      doc.text("Consigna: Abre varias pestañas en el navegador web (mínimo 5, máximo 10) y registra el consumo de recursos en Windows y Linux, observando especialmente CPU y memoria. Reflexiona sobre las diferencias encontradas.", 20, 30, { maxWidth: 170 });
+
+      doc.autoTable({
+        startY: 50,
+        head: [['Navegador', 'N° Pestañas', 'CPU % Windows', 'Memoria MB Windows', 'CPU % Linux', 'Memoria MB Linux', 'Observaciones']],
+        body: [
+          ['Chrome', '5', '', '', '', '', ''],
+          ['Firefox', '10', '', '', '', '', ''],
+        ],
+      });
+
+      doc.save("Planilla_Observacion_Actividad3.pdf");
+    }
+  </script>
+</p>
+<p><br />Proyector o pantalla para análisis grupal<br /><br />Activación de saberes previos (15 min)<br />Pregunta disparadora:<br />“¿Qué pasa dentro de la computadora cuando abrís muchas pestañas en tu navegador y otras aplicaciones al mismo tiempo?”</p>
+<p>Cada estudiante escribe ideas rápidas en notas digitales o papelitos.<br />Se comparten y agrupan en categorías: procesos, memoria, CPU, multitarea, lentitud.<br />Breve resumen del docente: “El sistema operativo coordina todos estos procesos para que la computadora funcione correctamente.”<br /><br />Desarrollo paso a paso (60 min)<br />Fase 1 – Tabla comparativa básica (15 min)<br />Cada grupo completa una tabla con datos generales de su computadora:</p>
+<p>Sistema operativo (Windows/Linux)<br />Memoria total y libre<br />CPU total y uso promedio<br />Esto servirá de referencia antes de abrir varias pestañas o programas.<br />Fase 2 – Observación de multitarea (25 min)<br />Cada estudiante abre su navegador y:</p>
+<p>Abre 1 pestaña con un sitio simple → registra CPU/memoria.<br />Abre 5 pestañas adicionales con distintos sitios (videos, noticias, buscador, documentos online) → registra cambios.<br />Cierra algunas pestañas → observa cómo cambia el consumo de recursos.<br />Se completa la tabla comparativa con columnas:</p>
+<p>Número de pestañas abiertas<br />CPU usado (%)<br />Memoria usada (MB/GB)<br />Observaciones adicionales<br />Gamificación:</p>
+<p>+2 puntos si identifican correctamente el proceso principal del navegador.<br />+2 puntos si detectan cómo cambia el consumo al abrir/cerrar pestañas.<br />+1 punto extra si describen diferencias entre Windows y Linux.<br />Fase 3 – Estudio de caso aplicado (20 min)<br />Cada grupo recibe un escenario breve, por ejemplo:</p>
+<p>“La computadora se vuelve lenta mientras abrís muchas pestañas y reproducís un video.”<br />“Se quiere instalar un programa adicional mientras otras apps están abiertas.”<br />Reflexión grupal:</p>
+<p>¿Qué parte del sistema operativo está gestionando los recursos en ese momento?<br />¿Qué soluciones podrían mejorar el rendimiento?<br />Conectar con lo aprendido en Actividad 2 (uso del disco y memoria).<br /><br />Cierre y reflexión (15 min)<br />Discusión guiada:</p>
+<p>¿Qué aprendimos sobre el rol del sistema operativo en multitarea y gestión de recursos?<br />¿Qué diferencias notaron entre Windows y Linux?<br />Producto final: Cada grupo redacta 2-3 frases tipo “El sistema operativo permite que…”, armando un mural digital o físico de conclusiones.<br />Complemento opcional: Glosario colaborativo de términos clave: proceso, memoria, CPU, multitarea, kernel.<br /><br />Adaptaciones DUA<br />Plantillas con colores y gráficos para facilitar la lectura.<br />Capturas de pantalla como evidencia para estudiantes con dificultades de escritura.<br />Alternativa oral para explicar observaciones.<br />Ejemplos concretos y cotidianos (video, búsqueda en línea, juegos livianos) para motivar la conexión con su experiencia.<br /><br />Actividad 3(solo para uso docente):</p>
+<p>Esta actividad integra multitarea y consumo de recursos de forma práctica; mantiene comparación Windows vs Linux; cierra el bloque de actividades conectando teoría y práctica.</p></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<div id="packageLicense" class="cc cc-by-sa">
+<p><span>Obra publicada con</span> <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Licencia Creative Commons Reconocimiento Compartir igual 4.0</a></p>
+</div>
+</section>
+</div>
+<div id='bottomPagination'>
+<nav class="pagination noprt">
+<a href="actividad_2.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="bibliografa.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+</div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Creado con eXeLearning<span> (Ventana nueva)</span></span></a></p><script type="text/javascript" src="_style_js.js"></script></body></html>
